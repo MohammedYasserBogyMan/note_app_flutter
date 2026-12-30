@@ -103,7 +103,7 @@ Get up and running in less than 5 minutes:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/note_app_flutter.git
+git clone https://github.com/MohammedYasserBogyMan/note_app_flutter.git
 
 # Navigate to project directory
 cd note_app_flutter
@@ -137,7 +137,7 @@ Before you begin, ensure you have the following installed:
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/yourusername/note_app_flutter.git
+   git clone https://github.com/MohammedYasserBogyMan/note_app_flutter.git
    cd note_app_flutter
    ```
 
